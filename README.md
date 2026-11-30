@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi IM OMAR KHAIRY 👋
 
 <!--
 **OmarKhairyAI/OmarKhairyAI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.

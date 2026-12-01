@@ -64,10 +64,10 @@ Open to collaboration, new ideas, and opportunities in AI engineering.
 <a href="https://www.linkedin.com/in/eng-omarkhairy-undefined-651295445">
   <img src="https://img.shields.io/badge/LinkedIn-Omar_Khairy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/OmarKhairyAI">
   <img src="https://img.shields.io/badge/GitHub-YOUR_USERNAME-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-<a href="mailto:YOUR_EMAIL@gmail.com">
+<a href="mailto:omarkhairy907@gmail.com">
   <img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 

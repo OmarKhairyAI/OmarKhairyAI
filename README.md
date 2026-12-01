@@ -8,8 +8,8 @@
 </p>
 
 <a href="https://www.linkedin.com/in/eng-omarkhairy-undefined-651295445"><img src="https://skillicons.dev/icons?i=linkedin" height="42" alt="LinkedIn" /></a>&nbsp;&nbsp;
-<a href="https://github.com/YOUR_USERNAME"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>&nbsp;&nbsp;
-<a href="mailto:YOUR_EMAIL@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email" /></a>
+<a href="https://github.com/OmarKhairyAI"><img src="https://skillicons.dev/icons?i=github" height="42" alt="GitHub" /></a>&nbsp;&nbsp;
+<a href="mailto:omarkhairy907@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="42" alt="Email" /></a>
 
 </div>
 
